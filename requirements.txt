@@ -1,0 +1,9 @@
+langchain
+langchain_core
+streamlit
+langchain_groq
+dotenv
+langchain_community
+langchain_openai
+langchain_text_splitters
+langchain_chroma
